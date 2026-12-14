@@ -1,0 +1,295 @@
+*{
+    margin: 0px;
+}
+body{
+    background-color: linear-gradient(#d283e2, #e2b4d8, #e2e06b);
+}
+.box{
+    width: auto;
+    height: 40px;
+    background-color: rgb(3, 3, 3);
+    margin:auto;
+}
+.inner{
+    width: 800px;
+    height: 10px;
+    margin: auto;
+   
+}
+.in{
+    width: 400px;
+    height: 30px;
+    margin: right;
+    margin-top: 10px;
+    float:left;
+     color:aliceblue;
+}
+.ner{
+width: 400px;
+    height: 30px;
+    margin: left;
+    margin-top: 10px;
+    float:left;
+    color: aliceblue;
+}
+/* .main{
+    width: 100px;
+    height: 60px;
+    margin:auto;
+    font-size: 100px;
+} */
+
+/* Header & Navigation */
+.header-container {
+    width: 100%;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+}
+
+.main {
+    font-size: 100px;
+    font-weight: bold;
+    letter-spacing: 10px;
+    margin-bottom: 15px;
+}
+.navbar {
+    display: flex;
+    gap: 30px;
+}
+.navbar a {
+    text-decoration: none;
+    color: #111;
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: uppercase;
+    transition: color 0.2s ease;
+}
+
+.navbar a:hover {
+    color: #777;
+}
+.box2{
+    width:auto;
+    height: 400px;
+    margin-top: -50px;
+    margin:100px;
+    background-image: url(../img/banner.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top;
+}
+.box2:hover{
+    background-image: url(../img/banner2.avif);
+}
+hr{margin-left: 216px;  letter-spacing: 5px;}
+.h4{margin: 80px 0px -25px 240px; letter-spacing: 5px;}
+.h2{margin: 0px 0px -20px 200px; font-size: 150px; letter-spacing: 25px;}
+.h3{margin: 0px 0px 10px 180px;  letter-spacing: 5px;}
+.btn{margin: 0px 0px 10px 280px; padding: 10px;  background-color: rgb(216, 197, 161); letter-spacing: 5px;}
+
+.box3{
+    width:auto;
+    margin-left: 20px;
+    margin:auto;
+}
+.line-one{
+      width: 400px;
+      height: 700px;
+      float: left;
+      margin-left: 35px;
+}
+.pic1{
+    width: 400px;
+      height: 600px;
+      background-image: url(../img/aza1.webp);
+      margin:auto;
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      float: left;
+}
+.pic1:hover{
+    background-image: url(../img/aza1b.webp);
+    transition: 2s;
+}
+.text1{
+    width: 400px;
+    height: 100px;
+    margin: 0%;
+    float: left;
+}
+.pic2{
+    width: 400px;
+      height: 600px;
+      background-image: url(../img/aza2.jpg);
+      margin:auto;
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      float: left;
+}
+.pic2:hover{
+    background-image: url(../img/aza2b.jpg);
+    transition: 2s;
+}
+.text2{
+    width: 400px;
+    height: 100px;
+    margin: 0%;
+    float: left;
+}
+.pic3{
+    width: 400px;
+      height: 600px;
+      background-image: url(../img/aza3.webp);
+      margin:auto;
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      float: left;
+}
+.pic3:hover{
+    background-image: url(../img/aza3b.webp);
+    transition: 2s;
+}
+.text3{
+    width: 400px;
+    height: 100px;
+    margin: 0%;
+    float: left;
+}
+
+.line-two{
+      width: 400px;
+      height: 700px;
+      float: left;
+      margin-left: 35px;
+}
+.pic4{
+    width: 400px;
+      height: 600px;
+      background-image: url(../img/aza4.webp);
+      margin:auto;
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      float: left;
+}
+.pic4:hover{
+    background-image: url(../img/aza4b.webp);
+    transition: 2s;
+}
+.text4{
+    width: 400px;
+    height: 100px;
+    margin: 0%;
+    float: left;
+}
+.pic5{
+    width: 400px;
+      height: 600px;
+      background-image: url(../img/aza5.jpg);
+      margin:auto;
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      float: left;
+}
+.pic5:hover{
+    background-image: url(../img/aza5b.jpg);
+    transition: 2s;
+}
+.text5{
+    width: 400px;
+    height: 100px;
+    margin: 0%;
+    float: left;
+}
+.pic6{
+    width: 400px;
+      height: 600px;
+      background-image: url(../img/aza6.jpg);
+      margin:auto;
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      float: left;
+}
+.pic6:hover{
+    background-image: url(../img/aza6b.webp);
+    transition: 2s;
+}
+.text6{
+    width: 400px;
+    height: 100px;
+    margin: 0%;
+    float: left;
+}
+
+.line-three{
+      width: 400px;
+      height: 700px;
+      float: left;
+      margin-left: 35px;
+}
+.pic7{
+    width: 400px;
+      height: 600px;
+      background-image: url(../img/aza7.webp);
+      margin:auto;
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      float: left;
+}
+.pic7:hover{
+    background-image: url(../img/aza7b.webp);
+    transition: 2s;
+}
+.text7{
+    width: 400px;
+    height: 100px;
+    margin: 0%;
+    float: left;
+}
+.pic8{
+    width: 400px;
+      height: 600px;
+      background-image: url(../img/aza8.webp);
+      margin:auto;
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      float: left;
+}
+.pic8:hover{
+    background-image: url(../img/aza8b.webp);
+    transition: 2s;
+}
+.text8{
+    width: 400px;
+    height: 100px;
+    float: left;
+}
+.pic9{
+    width: 400px;
+      height: 600px;
+      background-image: url(../img/aza9.jpg);
+      margin:auto;
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      float: left;
+}
+.pic9:hover{
+    background-image: url(../img/aza9b.webp);
+    transition: 2s;
+}
+.text9{
+    width: 400px;
+    height: 100px;
+    float: left;
+}
